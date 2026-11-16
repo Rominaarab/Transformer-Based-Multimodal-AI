@@ -1,3 +1,5 @@
+[Portfolio overview and GitHub run guide](PORTFOLIO.md)
+
 ---
 
 # Multi-Omics Causal Transformer for Non-Small Cell Lung Cancer (NSCLC)
